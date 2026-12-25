@@ -15,7 +15,9 @@ Leave a year to a professional, or the right route, when in that year the person
 - received severance they want to spread over several years
 - was told by the Tax Authority to file
 
-**Small one-off income,** such as a few private lessons, doesn't automatically rule a year out, but it has to be reported. Look up how that kind of income is classified and where it goes on the return. If it was regular, or you can't tell, send that year to a professional.
+**Small one-off income,** such as a few private lessons, doesn't automatically rule a year out, but it has to be reported. Look up how that kind of income is classified and where it goes on the return. If the classification isn't clear, say what it was in the attached note and go on. Send the year to a professional only if it was really a business.
+
+**Ordinary investing** through an Israeli bank or broker usually doesn't rule a year out, because tax is withheld at source. Ask for form 867 if they sold anything, and include it.
 
 **Married couples** generally file together and must report both spouses' income, even if only one of them is owed money. That means both sets of documents, and a choice of registered spouse. Separated couples need extra paperwork. Go by marital status in the tax year, not today. For the year of a wedding or a separation, look up how that year is treated.
 
@@ -53,4 +55,4 @@ Ask only what applies, in one friendly message:
 | Private pension or life insurance | Credit or deduction | Annual certificate from the fund |
 | Investments sold | Losses may offset gains. Tax may have been over-withheld | Form 867 from the bank or broker |
 
-Claim only what the person can prove. National Insurance contributions deducted from salary aren't refunded through this process.
+Claim credits the person can back up. If a document will take time, weigh its value: file without a small credit, or wait for a big one if the deadline allows. National Insurance contributions deducted from salary aren't refunded through this process.

@@ -9,6 +9,8 @@ Most people doing this know nothing about tax and don't want to learn. Run it li
 
 The websites change and every person's case differs, so this describes what has to be true at each stage and leaves the clicks to you. Read the page in front of you. If it disagrees with this skill, the page wins.
 
+**The goal is a filed return.** Most cases are simple, so carry people to the end. When something is missing or unclear, look for the way through before raising it, and weigh how much it matters to the result. A small gap is something to handle and mention, not a reason to stop. Stop a year only for a real problem: this route doesn't fit it, it comes out as a debt, or finishing would mean stating something false.
+
 - `references/site-notes.md`: where things are and the traps in the Tax Authority's sites. Read it before opening the browser.
 - `references/entitlements.md`: who this fits, and what commonly makes a refund bigger. Read it before the intake questions.
 
@@ -65,12 +67,13 @@ Then complete the online return for one year at a time. Enter totals across all 
 The return has to be complete. They will declare that it includes **all** their income for that year, so:
 
 - Include every source you know about, even when it doesn't change the result.
-- If a figure is missing, get it: another certificate, a payment notice, or a call to the payer. Wait if you have to, as long as the deadline allows.
-- If the deadline is about to pass and a figure still can't be found, explain the gap plainly and suggest they ask the Tax Authority or a professional how to file with it disclosed. Don't encourage them to sign something you both know is incomplete.
+- If a figure is missing, make a quick effort to get it: another certificate, a payment notice, or the bank statement showing the deposit.
+- **A missing figure shouldn't block the filing.** If the exact amount can't be found, work out a reasonable one from what they have, or leave the field empty if there's nothing to go on. Either way, attach a short note with the documents saying what the income was, that the amount is estimated or missing, and why. Write the note for them. That keeps the declaration honest and the filing moving.
+- Tell them in a sentence what the gap is and whether it could change the refund. Then it's their decision.
 
 ### 6. Review and hand over
 
-Run the site's own check and calculation. Its result should match your estimate. If it doesn't, find out why before going on.
+Run the site's own check and calculation. Its result should match your estimate. A small difference is fine. If it's large, find out why, since it usually means a mistyped figure or a missed credit.
 
 Then stop and show them a short summary: income, tax withheld, tax due, expected refund, bank account, attached documents, and what the declaration says. Ask once more whether there was any other income that year. After they approve, tell them exactly what to click.
 
