@@ -45,6 +45,10 @@ People who were salaried in the last six years, especially if they changed jobs,
 4. You review the numbers and submit.
 5. It offers to set a reminder. Simple cases are often paid within one to three months. Later, ask "what's happening with my tax refund?".
 
+## Did it work for you?
+
+Give the repo a ⭐. It helps other people see that this is real and worth trying.
+
 ## Good to know
 
 You type your own ID, passwords, codes, card and bank details. Nothing is submitted without you. Your documents stay on your computer, apart from what Claude processes and what you send to the official sites.
@@ -76,6 +80,8 @@ https://github.com/DeanBaron/israel-tax-refund
 **למי זה מתאים:** למי שהיו שכירים בשש השנים האחרונות, בעיקר אם החלפתם עבודה או עבדתם רק חלק מהשנה. שנים שבהן הייתם עצמאים או בעלי שליטה בחברה דורשות מסלול אחר, אבל Claude עדיין יכול לטפל בשאר השנים.
 
 **שימו לב למועד:** את שנת 2020 אפשר להגיש רק עד 31.12.2026.
+
+**עבד לכם?** תנו ⭐ לפרויקט. זה עוזר לאחרים להבין שזה אמיתי.
 
 **זה לא ייעוץ מס, והשימוש על אחריותכם בלבד.** פרטים ב-[DISCLAIMER](DISCLAIMER.md).
 
