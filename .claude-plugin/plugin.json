@@ -1,0 +1,7 @@
+{
+  "name": "israel-tax-refund",
+  "description": "Files an Israeli income-tax refund (החזר מס) end to end in the browser, and checks up on it afterwards",
+  "version": "1.0.0",
+  "author": { "name": "DeanBaron" },
+  "license": "MIT"
+}

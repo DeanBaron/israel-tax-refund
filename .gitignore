@@ -1,0 +1,6 @@
+.DS_Store
+# Personal tax files never belong in this repository
+tax-refund/
+!skills/tax-refund/
+*.pdf
+private/

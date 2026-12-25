@@ -1,0 +1,12 @@
+{
+  "name": "israel-tax-refund",
+  "owner": { "name": "DeanBaron" },
+  "metadata": { "description": "Israeli income-tax refund skills for Claude" },
+  "plugins": [
+    {
+      "name": "israel-tax-refund",
+      "source": "./",
+      "description": "Files an Israeli income-tax refund (החזר מס) end to end in the browser, and checks up on it afterwards"
+    }
+  ]
+}
